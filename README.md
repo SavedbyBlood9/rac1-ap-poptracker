@@ -96,3 +96,13 @@ To tweak one drawn icon, edit its SVG in `art/` and run only `render_art.js`. Ru
 rewrites the SVGs from `tools/art.py`, which overwrites hand edits. `tools/generate.py` keeps
 existing images; `--placeholders` overwrites them with plain text tiles. The settings icons are
 still simple text tiles.
+
+## License
+
+The pack's code, scripts and data are released under the [MIT License](LICENSE), the same
+license as ArchipelagoRAC2.
+
+The license does not cover third-party artwork: the item icons and planet images in
+`art/sheet/` (and the `images/` made from them) belong to their respective owners and are
+included for use with this tracker only. The drawn art made by `tools/art.py` is covered by the
+MIT License.
