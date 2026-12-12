@@ -73,9 +73,8 @@ The item, planet and map images come from `tools/art.py`.
   corners that aren't part of the symbol are listed in `CLEAR_CORNERS`. An SVG placed at
   `art/icons/<item>.svg` takes precedence over the sheet tile for that item.
 - **Planets** (the map, the coordinates items, and the "Starting planet" setting) use the images
-  in `art/sheet/planets.png`. `tools/import_planets.py` keys out the purple background, adds a
-  target marker to the coordinates icons, and pastes the planets onto the map. To change which
-  image goes with which planet, edit `PLANETS` in that script.
+  in `art/sheet/planets.png`. `tools/import_planets.py`  adds a target marker to the coordinates icons,
+  and pastes the planets onto the map. To change which image goes with which planet, edit `PLANETS` in that script.
 - **Gold bolt and goal** use `art/sheet/gold_bolt.webp` and `art/sheet/goal.png` (also imported by
   `tools/import_sheet.py`; see `IMAGES` there).
 - **The map background** (nebulae, stars, route, labels) is drawn art from
