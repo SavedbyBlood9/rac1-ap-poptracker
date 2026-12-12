@@ -1,0 +1,8 @@
+[
+  {
+    "name": "galaxy",
+    "img": "images/maps/galaxy.png",
+    "location_size": 56,
+    "location_border_thickness": 6
+  }
+]

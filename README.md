@@ -1,0 +1,98 @@
+# Ratchet & Clank (OpenRAC) Archipelago — PopTracker pack
+
+A [PopTracker](https://github.com/black-sliver/PopTracker) pack for the Ratchet & Clank 1
+Archipelago world from [OpenRAC/openrac-mods](https://github.com/OpenRAC/openrac-mods)
+(`archipelago/apworld/rac1`, game name `Ratchet & Clank`). Built against apworld **2.5.15**.
+
+![screenshot](docs/screenshot.png)
+
+## Features
+
+- **All 135 locations** on a galaxy map, one node per planet, in game order: gadgets, weapons,
+  vendor slots, gold bolts, infobots, NPC coordinate rewards, skill points and gold weapon cases.
+  Drek's fight is shown too, as a goal section on Veldin (return).
+- **Logic that matches the apworld's `rules.py`:**
+  - A planet opens with its coordinates. Veldin and the starting planet are always open, and
+    Drek's Fleet also needs the Hologuise.
+  - A location needs its required gadgets, one of its "any of these" items, and the coordinates
+    of any other planet it involves.
+  - **Yellow (sequence break)** means the location is in logic only on Expert: you're missing a
+    gadget the game's normal route uses there. On Expert logic, those locations show green.
+  - Gold weapon cases need 40 gold bolts and Drek beaten (unless New Game+ is on).
+  - A gold weapon counts as its base weapon.
+- **Archipelago autotracking:**
+  - Received items and checked locations update the tracker.
+  - The slot's settings come from slot data: logic level, every shuffle option, New Game+,
+    random start and the starting planet.
+  - Skill point and gold-case locations are hidden unless their option is on.
+- **Manual play:** every item and setting can be clicked. "Logic" and "Starting planet" cycle
+  through their values.
+
+## Install
+
+1. Download `dist/rac1-openrac-archipelago-poptracker.zip`, or zip this folder yourself.
+2. Put the zip (or the folder) in PopTracker's `packs` folder: `Documents/PopTracker/packs` on
+   Windows, `~/PopTracker/packs` on Linux and macOS.
+3. In PopTracker, open the pack ("Ratchet & Clank (OpenRAC) Archipelago").
+4. Click **AP** in the top bar and enter the server (e.g. `archipelago.gg:38281`), your slot
+   name and the password, if there is one.
+
+Requires PopTracker 0.25.6 or newer.
+
+## Updating for a new apworld version
+
+The items, locations, map, icons and `scripts/data.lua` are generated from the apworld's
+`data.py`. The script parses `data.py` and never executes it:
+
+```sh
+pip install pillow lupa
+python3 -I tools/generate.py path/to/openrac-mods/archipelago/apworld/rac1
+python3 -I tools/test_logic.py path/to/openrac-mods/archipelago/apworld/rac1   # logic + autotracking tests
+```
+
+- `tools/test_logic.py` runs the pack's Lua against an independent Python port of `rules.py`
+  over thousands of random inventories and settings. It also simulates the autotracking
+  handlers.
+- `tools/art.py`, `tools/render_art.js`, `tools/import_sheet.py` and `tools/import_planets.py` build the artwork (see Art below).
+- `tools/fake_ap_server.py` is a minimal Archipelago server for testing a real PopTracker
+  connection.
+- If the apworld's `rules.py`, `gold_weapons.py`, `npc_infobots.py` or slot data change, update
+  `tools/apdata.py`, `scripts/logic.lua` and `scripts/autotracking.lua` to match.
+
+Hand-written files: `manifest.json`, `scripts/init.lua`, `scripts/logic.lua`,
+`scripts/autotracking.lua`, and the `tools/` scripts. Everything else is generated.
+The item, planet and map images come from `tools/art.py`.
+
+## Art
+
+- **Weapons, gold weapons, gadgets and items** use the icon sheet in `art/sheet/icons.png`.
+  `tools/import_sheet.py` cuts out the 32x32 tiles and rebuilds each as a clean 128x128 icon:
+  the dark symbol is traced into a smooth anti-aliased shape and drawn on a fresh rounded tile in
+  the original tile colour, saved to `images/items/`. To change which tile goes with which item,
+  edit `TILES` in that script and re-run `python3 -I tools/import_sheet.py`. Tiles with dark
+  corners that aren't part of the symbol are listed in `CLEAR_CORNERS`. An SVG placed at
+  `art/icons/<item>.svg` takes precedence over the sheet tile for that item.
+- **Planets** (the map, the coordinates items, and the "Starting planet" setting) use the images
+  in `art/sheet/planets.png`. `tools/import_planets.py` keys out the purple background, adds a
+  target marker to the coordinates icons, and pastes the planets onto the map. To change which
+  image goes with which planet, edit `PLANETS` in that script.
+- **Gold bolt and goal** use `art/sheet/gold_bolt.webp` and `art/sheet/goal.png` (also imported by
+  `tools/import_sheet.py`; see `IMAGES` there).
+- **The map background** (nebulae, stars, route, labels) is drawn art from
+  `tools/art.py` (SVG sources in `art/`). The drawn versions of everything the sheets cover are
+  kept in `art/drawn/` for reference.
+
+```sh
+python3 -I tools/art.py           # writes art/**/*.svg (skips items covered by the sheets)
+node tools/render_art.js          # renders them to images/**/*.png (needs Playwright + Chromium)
+python3 -I tools/import_sheet.py  # sheet icons, gold bolt and goal into images/items/
+python3 -I tools/import_planets.py  # planet icons, coordinates icons, planets on the map
+```
+
+Run them in this order: `import_planets.py` pastes the planets onto the map background that
+`render_art.js` renders.
+
+To tweak one drawn icon, edit its SVG in `art/` and run only `render_art.js`. Running `art.py`
+rewrites the SVGs from `tools/art.py`, which overwrites hand edits. `tools/generate.py` keeps
+existing images; `--placeholders` overwrites them with plain text tiles. The settings icons are
+still simple text tiles.

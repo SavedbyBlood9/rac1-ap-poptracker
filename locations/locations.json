@@ -1,0 +1,1359 @@
+[
+  {
+    "name": "Veldin",
+    "access_rules": [
+      "^$rac1_planet|1"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 170,
+        "y": 140
+      }
+    ],
+    "sections": [
+      {
+        "name": "the starting Bomb Glove",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380319242"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Novalis",
+    "access_rules": [
+      "^$rac1_planet|2"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 485,
+        "y": 140
+      }
+    ],
+    "sections": [
+      {
+        "name": "the vendor's Pyrocitor",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380253968"
+        ]
+      },
+      {
+        "name": "gold bolt 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380450560"
+        ]
+      },
+      {
+        "name": "gold bolt 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380450561"
+        ]
+      },
+      {
+        "name": "gold bolt 3",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380450562"
+        ]
+      },
+      {
+        "name": "skill point",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381236992"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "Gold weapon case: Bomb Glove",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381302282"
+        ],
+        "visibility_rules": [
+          "opt_gold_weapons"
+        ]
+      },
+      {
+        "name": "Gold weapon case: Pyrocitor",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381302288"
+        ],
+        "visibility_rules": [
+          "opt_gold_weapons"
+        ]
+      },
+      {
+        "name": "Gold weapon case: Blaster",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381302287"
+        ],
+        "visibility_rules": [
+          "opt_gold_weapons"
+        ]
+      },
+      {
+        "name": "Gold weapon case: Glove of Doom",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381302292"
+        ],
+        "visibility_rules": [
+          "opt_gold_weapons"
+        ]
+      },
+      {
+        "name": "Gold weapon case: Mine Glove",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381302289"
+        ],
+        "visibility_rules": [
+          "opt_gold_weapons"
+        ]
+      },
+      {
+        "name": "Gold weapon case: Devastator",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381302283"
+        ],
+        "visibility_rules": [
+          "opt_gold_weapons"
+        ]
+      },
+      {
+        "name": "Gold weapon case: Decoy Glove",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381302297"
+        ],
+        "visibility_rules": [
+          "opt_gold_weapons"
+        ]
+      },
+      {
+        "name": "Gold weapon case: Tesla Claw",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381302291"
+        ],
+        "visibility_rules": [
+          "opt_gold_weapons"
+        ]
+      },
+      {
+        "name": "Gold weapon case: Suck Cannon",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381302281"
+        ],
+        "visibility_rules": [
+          "opt_gold_weapons"
+        ]
+      },
+      {
+        "name": "Gold weapon case: Morph-o-Ray",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381302293"
+        ],
+        "visibility_rules": [
+          "opt_gold_weapons"
+        ]
+      },
+      {
+        "name": "the coordinates of Aridia",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381368066"
+        ]
+      },
+      {
+        "name": "Agnogg's ship, the coordinates of Kerwan",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381368067"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Aridia",
+    "access_rules": [
+      "^$rac1_planet|3"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 800,
+        "y": 140
+      }
+    ],
+    "sections": [
+      {
+        "name": "Skid McMarx",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380188702"
+        ]
+      },
+      {
+        "name": "the Trespasser's pickup",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380188698"
+        ]
+      },
+      {
+        "name": "Skid's agent, after the race",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380188677"
+        ]
+      },
+      {
+        "name": "gold bolt 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380450816"
+        ]
+      },
+      {
+        "name": "gold bolt 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380450817"
+        ]
+      },
+      {
+        "name": "gold bolt 3",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380450818"
+        ]
+      },
+      {
+        "name": "gold bolt 4",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380450819"
+        ]
+      },
+      {
+        "name": "skill point 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381237249"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "skill point 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381237250"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Kerwan",
+    "access_rules": [
+      "^$rac1_planet|4"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 1115,
+        "y": 140
+      }
+    ],
+    "sections": [
+      {
+        "name": "Big Al",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380188930"
+        ]
+      },
+      {
+        "name": "the vendor's Blaster",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380254479"
+        ]
+      },
+      {
+        "name": "Helga",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380188940"
+        ]
+      },
+      {
+        "name": "the infobot",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380385539"
+        ]
+      },
+      {
+        "name": "gold bolt 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380451072"
+        ]
+      },
+      {
+        "name": "gold bolt 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380451073"
+        ]
+      },
+      {
+        "name": "gold bolt 3",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380451074"
+        ]
+      },
+      {
+        "name": "skill point 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381237507"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "skill point 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381237508"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "skill point 3",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381237509"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Eudora",
+    "access_rules": [
+      "^$rac1_planet|5"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 1430,
+        "y": 140
+      }
+    ],
+    "sections": [
+      {
+        "name": "the vendor's Glove of Doom",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380254740"
+        ]
+      },
+      {
+        "name": "the warp pad",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380189193"
+        ]
+      },
+      {
+        "name": "gold bolt",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380451328"
+        ]
+      },
+      {
+        "name": "skill point",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381237766"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "the coordinates of Blarg",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381368838"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Rilgar",
+    "access_rules": [
+      "^$rac1_planet|6"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 1430,
+        "y": 380
+      }
+    ],
+    "sections": [
+      {
+        "name": "the vendor's Mine Glove",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380254993"
+        ]
+      },
+      {
+        "name": "the shady salesman",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380189463"
+        ]
+      },
+      {
+        "name": "gold bolt 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380451584"
+        ]
+      },
+      {
+        "name": "gold bolt 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380451585"
+        ]
+      },
+      {
+        "name": "the Hoverboard race",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380582656"
+        ]
+      },
+      {
+        "name": "skill point 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381238023"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "skill point 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381238024"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "skill point 3",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381238025"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "the bouncer, the coordinates of Umbris",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381369095"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Blarg",
+    "access_rules": [
+      "^$rac1_planet|7"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 1115,
+        "y": 380
+      }
+    ],
+    "sections": [
+      {
+        "name": "the vendor's Taunter",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380255246"
+        ]
+      },
+      {
+        "name": "the Hydrodisplacer's pickup",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380189718"
+        ]
+      },
+      {
+        "name": "Fred",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380189725"
+        ]
+      },
+      {
+        "name": "gold bolt 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380451840"
+        ]
+      },
+      {
+        "name": "gold bolt 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380451841"
+        ]
+      },
+      {
+        "name": "skill point",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381238282"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "the shuttle, the coordinates of Rilgar",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381369349"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Umbris",
+    "access_rules": [
+      "^$rac1_planet|8"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 800,
+        "y": 380
+      }
+    ],
+    "sections": [
+      {
+        "name": "gold bolt 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380452096"
+        ]
+      },
+      {
+        "name": "gold bolt 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380452097"
+        ]
+      },
+      {
+        "name": "the coordinates of Batalia",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381369608"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Batalia",
+    "access_rules": [
+      "^$rac1_planet|9"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 485,
+        "y": 380
+      }
+    ],
+    "sections": [
+      {
+        "name": "the vendor's Devastator",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380255755"
+        ]
+      },
+      {
+        "name": "the turret's commando",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380190235"
+        ]
+      },
+      {
+        "name": "gold bolt 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380452352"
+        ]
+      },
+      {
+        "name": "gold bolt 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380452353"
+        ]
+      },
+      {
+        "name": "skill point 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381238795"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "skill point 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381238796"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "skill point 3",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381238797"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "the commando, the coordinates of Orxon",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381369866"
+        ]
+      },
+      {
+        "name": "the deserter, the coordinates of Gaspar",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381369865"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Gaspar",
+    "access_rules": [
+      "^$rac1_planet|10"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 170,
+        "y": 380
+      }
+    ],
+    "sections": [
+      {
+        "name": "the vendor's Walloper",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380256018"
+        ]
+      },
+      {
+        "name": "the Pilot's Helmet's pickup",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380190471"
+        ]
+      },
+      {
+        "name": "gold bolt 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380452608"
+        ]
+      },
+      {
+        "name": "gold bolt 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380452609"
+        ]
+      },
+      {
+        "name": "skill point 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381239054"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "skill point 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381239055"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Orxon",
+    "access_rules": [
+      "^$rac1_planet|11"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 170,
+        "y": 620
+      }
+    ],
+    "sections": [
+      {
+        "name": "the vendor's Visibomb Gun",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380256269"
+        ]
+      },
+      {
+        "name": "Clank finds the Magneboots",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380190748"
+        ]
+      },
+      {
+        "name": "Clank's infobot",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380387330"
+        ]
+      },
+      {
+        "name": "Ratchet's infobot",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380387332"
+        ]
+      },
+      {
+        "name": "gold bolt 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380452864"
+        ]
+      },
+      {
+        "name": "gold bolt 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380452865"
+        ]
+      },
+      {
+        "name": "Premium Nanotech",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380583939"
+        ]
+      },
+      {
+        "name": "Ultra Nanotech",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380583940"
+        ]
+      },
+      {
+        "name": "skill point 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381239312"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "skill point 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381239313"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pokitaru",
+    "access_rules": [
+      "^$rac1_planet|12"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 485,
+        "y": 620
+      }
+    ],
+    "sections": [
+      {
+        "name": "the vendor's Decoy Glove",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380256537"
+        ]
+      },
+      {
+        "name": "Bob",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380190979"
+        ]
+      },
+      {
+        "name": "the resort owner",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380190982"
+        ]
+      },
+      {
+        "name": "the Persuader",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380584197"
+        ]
+      },
+      {
+        "name": "gold bolt",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380453120"
+        ]
+      },
+      {
+        "name": "skill point 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381239570"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "skill point 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381239571"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Hoven",
+    "access_rules": [
+      "^$rac1_planet|13"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 800,
+        "y": 620
+      }
+    ],
+    "sections": [
+      {
+        "name": "the vendor's Drone Device",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380256792"
+        ]
+      },
+      {
+        "name": "Edwina",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380191236"
+        ]
+      },
+      {
+        "name": "gold bolt 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380453376"
+        ]
+      },
+      {
+        "name": "gold bolt 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380453377"
+        ]
+      },
+      {
+        "name": "the Foreman's Raritanium",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380584449"
+        ]
+      },
+      {
+        "name": "skill point 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381239828"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "skill point 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381239829"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "the coordinates of Gemlik",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381370893"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Gemlik",
+    "access_rules": [
+      "^$rac1_planet|14"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 1115,
+        "y": 620
+      }
+    ],
+    "sections": [
+      {
+        "name": "gold bolt",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380453632"
+        ]
+      },
+      {
+        "name": "skill point",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381240086"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "the coordinates of Oltanis",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381371150"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Oltanis",
+    "access_rules": [
+      "^$rac1_planet|15"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 1430,
+        "y": 620
+      }
+    ],
+    "sections": [
+      {
+        "name": "the vendor's Tesla Claw",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380257299"
+        ]
+      },
+      {
+        "name": "the PDA's seller",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380191776"
+        ]
+      },
+      {
+        "name": "the Morph-o-Ray's pickup",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380191765"
+        ]
+      },
+      {
+        "name": "gold bolt 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380453888"
+        ]
+      },
+      {
+        "name": "gold bolt 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380453889"
+        ]
+      },
+      {
+        "name": "gold bolt 3",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380453890"
+        ]
+      },
+      {
+        "name": "gold bolt 4",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380453891"
+        ]
+      },
+      {
+        "name": "skill point 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381240343"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "skill point 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381240344"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "Sam, the coordinates of Quartu",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381371407"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Quartu",
+    "access_rules": [
+      "^$rac1_planet|16"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 1430,
+        "y": 860
+      }
+    ],
+    "sections": [
+      {
+        "name": "the Bolt Grabber's pickup",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380192034"
+        ]
+      },
+      {
+        "name": "gold bolt 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380454144"
+        ]
+      },
+      {
+        "name": "gold bolt 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380454145"
+        ]
+      },
+      {
+        "name": "the scientist, the coordinates of Kalebo III",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381371664"
+        ]
+      },
+      {
+        "name": "in disguise, the coordinates of Drek's Fleet",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381371665"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Kalebo III",
+    "access_rules": [
+      "^$rac1_planet|17"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 1115,
+        "y": 860
+      }
+    ],
+    "sections": [
+      {
+        "name": "the Gadgetron CEO's race",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380192287"
+        ]
+      },
+      {
+        "name": "the help desk",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380192289"
+        ]
+      },
+      {
+        "name": "gold bolt 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380454400"
+        ]
+      },
+      {
+        "name": "gold bolt 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380454401"
+        ]
+      },
+      {
+        "name": "skill point 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381240857"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "skill point 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381240858"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Drek's Fleet",
+    "access_rules": [
+      "^$rac1_planet|18"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 800,
+        "y": 860
+      }
+    ],
+    "sections": [
+      {
+        "name": "the infobot",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380389123"
+        ]
+      },
+      {
+        "name": "gold bolt 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380454656"
+        ]
+      },
+      {
+        "name": "gold bolt 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380454657"
+        ]
+      },
+      {
+        "name": "the CodeBot",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380585730"
+        ]
+      },
+      {
+        "name": "skill point 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381241115"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "skill point 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381241116"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Veldin (return)",
+    "access_rules": [
+      "^$rac1_planet|19"
+    ],
+    "map_locations": [
+      {
+        "map": "galaxy",
+        "x": 485,
+        "y": 860
+      }
+    ],
+    "sections": [
+      {
+        "name": "gold bolt 1",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380454912"
+        ]
+      },
+      {
+        "name": "gold bolt 2",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380454913"
+        ]
+      },
+      {
+        "name": "gold bolt 3",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1380454914"
+        ]
+      },
+      {
+        "name": "skill point",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|1381241373"
+        ],
+        "visibility_rules": [
+          "opt_skill_points"
+        ]
+      },
+      {
+        "name": "Drek (goal)",
+        "item_count": 1,
+        "access_rules": [
+          "^$rac1_loc|goal"
+        ]
+      }
+    ]
+  }
+]

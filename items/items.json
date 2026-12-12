@@ -1,0 +1,414 @@
+[
+  {
+    "name": "Heli-Pack",
+    "type": "toggle",
+    "img": "images/items/heli_pack.png",
+    "codes": "heli_pack"
+  },
+  {
+    "name": "Thruster-Pack",
+    "type": "toggle",
+    "img": "images/items/thruster_pack.png",
+    "codes": "thruster_pack"
+  },
+  {
+    "name": "Hydro-Pack",
+    "type": "toggle",
+    "img": "images/items/hydro_pack.png",
+    "codes": "hydro_pack"
+  },
+  {
+    "name": "Sonic Summoner",
+    "type": "toggle",
+    "img": "images/items/sonic_summoner.png",
+    "codes": "sonic_summoner"
+  },
+  {
+    "name": "O2 Mask",
+    "type": "toggle",
+    "img": "images/items/o2_mask.png",
+    "codes": "o2_mask"
+  },
+  {
+    "name": "Pilot's Helmet",
+    "type": "toggle",
+    "img": "images/items/pilot_s_helmet.png",
+    "codes": "pilot_s_helmet"
+  },
+  {
+    "name": "Suck Cannon",
+    "type": "toggle",
+    "img": "images/items/suck_cannon.png",
+    "codes": "suck_cannon"
+  },
+  {
+    "name": "Bomb Glove",
+    "type": "toggle",
+    "img": "images/items/bomb_glove.png",
+    "codes": "bomb_glove"
+  },
+  {
+    "name": "Devastator",
+    "type": "toggle",
+    "img": "images/items/devastator.png",
+    "codes": "devastator"
+  },
+  {
+    "name": "Swingshot",
+    "type": "toggle",
+    "img": "images/items/swingshot.png",
+    "codes": "swingshot"
+  },
+  {
+    "name": "Visibomb Gun",
+    "type": "toggle",
+    "img": "images/items/visibomb_gun.png",
+    "codes": "visibomb_gun"
+  },
+  {
+    "name": "Taunter",
+    "type": "toggle",
+    "img": "images/items/taunter.png",
+    "codes": "taunter"
+  },
+  {
+    "name": "Blaster",
+    "type": "toggle",
+    "img": "images/items/blaster.png",
+    "codes": "blaster"
+  },
+  {
+    "name": "Pyrocitor",
+    "type": "toggle",
+    "img": "images/items/pyrocitor.png",
+    "codes": "pyrocitor"
+  },
+  {
+    "name": "Mine Glove",
+    "type": "toggle",
+    "img": "images/items/mine_glove.png",
+    "codes": "mine_glove"
+  },
+  {
+    "name": "Walloper",
+    "type": "toggle",
+    "img": "images/items/walloper.png",
+    "codes": "walloper"
+  },
+  {
+    "name": "Tesla Claw",
+    "type": "toggle",
+    "img": "images/items/tesla_claw.png",
+    "codes": "tesla_claw"
+  },
+  {
+    "name": "Glove of Doom",
+    "type": "toggle",
+    "img": "images/items/glove_of_doom.png",
+    "codes": "glove_of_doom"
+  },
+  {
+    "name": "Morph-o-Ray",
+    "type": "toggle",
+    "img": "images/items/morph_o_ray.png",
+    "codes": "morph_o_ray"
+  },
+  {
+    "name": "Hydrodisplacer",
+    "type": "toggle",
+    "img": "images/items/hydrodisplacer.png",
+    "codes": "hydrodisplacer"
+  },
+  {
+    "name": "R.Y.N.O.",
+    "type": "toggle",
+    "img": "images/items/r_y_n_o.png",
+    "codes": "r_y_n_o"
+  },
+  {
+    "name": "Drone Device",
+    "type": "toggle",
+    "img": "images/items/drone_device.png",
+    "codes": "drone_device"
+  },
+  {
+    "name": "Decoy Glove",
+    "type": "toggle",
+    "img": "images/items/decoy_glove.png",
+    "codes": "decoy_glove"
+  },
+  {
+    "name": "Trespasser",
+    "type": "toggle",
+    "img": "images/items/trespasser.png",
+    "codes": "trespasser"
+  },
+  {
+    "name": "Metal Detector",
+    "type": "toggle",
+    "img": "images/items/metal_detector.png",
+    "codes": "metal_detector"
+  },
+  {
+    "name": "Magneboots",
+    "type": "toggle",
+    "img": "images/items/magneboots.png",
+    "codes": "magneboots"
+  },
+  {
+    "name": "Grindboots",
+    "type": "toggle",
+    "img": "images/items/grindboots.png",
+    "codes": "grindboots"
+  },
+  {
+    "name": "Hoverboard",
+    "type": "toggle",
+    "img": "images/items/hoverboard.png",
+    "codes": "hoverboard"
+  },
+  {
+    "name": "Hologuise",
+    "type": "toggle",
+    "img": "images/items/hologuise.png",
+    "codes": "hologuise"
+  },
+  {
+    "name": "PDA",
+    "type": "toggle",
+    "img": "images/items/pda.png",
+    "codes": "pda"
+  },
+  {
+    "name": "Map-o-Matic",
+    "type": "toggle",
+    "img": "images/items/map_o_matic.png",
+    "codes": "map_o_matic"
+  },
+  {
+    "name": "Bolt Grabber",
+    "type": "toggle",
+    "img": "images/items/bolt_grabber.png",
+    "codes": "bolt_grabber"
+  },
+  {
+    "name": "Persuader",
+    "type": "toggle",
+    "img": "images/items/persuader.png",
+    "codes": "persuader"
+  },
+  {
+    "name": "Eudora Coordinates",
+    "type": "toggle",
+    "img": "images/items/eudora_coordinates.png",
+    "codes": "eudora_coordinates"
+  },
+  {
+    "name": "Pokitaru Coordinates",
+    "type": "toggle",
+    "img": "images/items/pokitaru_coordinates.png",
+    "codes": "pokitaru_coordinates"
+  },
+  {
+    "name": "Hoven Coordinates",
+    "type": "toggle",
+    "img": "images/items/hoven_coordinates.png",
+    "codes": "hoven_coordinates"
+  },
+  {
+    "name": "Veldin (return) Coordinates",
+    "type": "toggle",
+    "img": "images/items/veldin_return_coordinates.png",
+    "codes": "veldin_return_coordinates"
+  },
+  {
+    "name": "Gold Bolt",
+    "type": "consumable",
+    "img": "images/items/gold_bolt.png",
+    "codes": "gold_bolt",
+    "max_quantity": 99,
+    "min_quantity": 0,
+    "increment": 1,
+    "decrement": 1
+  },
+  {
+    "name": "Platinum Zoomerator",
+    "type": "toggle",
+    "img": "images/items/platinum_zoomerator.png",
+    "codes": "platinum_zoomerator"
+  },
+  {
+    "name": "Raritanium",
+    "type": "toggle",
+    "img": "images/items/raritanium.png",
+    "codes": "raritanium"
+  },
+  {
+    "name": "CodeBot",
+    "type": "toggle",
+    "img": "images/items/codebot.png",
+    "codes": "codebot"
+  },
+  {
+    "name": "Premium Nanotech",
+    "type": "toggle",
+    "img": "images/items/premium_nanotech.png",
+    "codes": "premium_nanotech"
+  },
+  {
+    "name": "Ultra Nanotech",
+    "type": "toggle",
+    "img": "images/items/ultra_nanotech.png",
+    "codes": "ultra_nanotech"
+  },
+  {
+    "name": "Gold Bomb Glove",
+    "type": "toggle",
+    "img": "images/items/gold_bomb_glove.png",
+    "codes": "gold_bomb_glove"
+  },
+  {
+    "name": "Gold Pyrocitor",
+    "type": "toggle",
+    "img": "images/items/gold_pyrocitor.png",
+    "codes": "gold_pyrocitor"
+  },
+  {
+    "name": "Gold Blaster",
+    "type": "toggle",
+    "img": "images/items/gold_blaster.png",
+    "codes": "gold_blaster"
+  },
+  {
+    "name": "Gold Glove of Doom",
+    "type": "toggle",
+    "img": "images/items/gold_glove_of_doom.png",
+    "codes": "gold_glove_of_doom"
+  },
+  {
+    "name": "Gold Mine Glove",
+    "type": "toggle",
+    "img": "images/items/gold_mine_glove.png",
+    "codes": "gold_mine_glove"
+  },
+  {
+    "name": "Gold Devastator",
+    "type": "toggle",
+    "img": "images/items/gold_devastator.png",
+    "codes": "gold_devastator"
+  },
+  {
+    "name": "Gold Decoy Glove",
+    "type": "toggle",
+    "img": "images/items/gold_decoy_glove.png",
+    "codes": "gold_decoy_glove"
+  },
+  {
+    "name": "Gold Tesla Claw",
+    "type": "toggle",
+    "img": "images/items/gold_tesla_claw.png",
+    "codes": "gold_tesla_claw"
+  },
+  {
+    "name": "Gold Suck Cannon",
+    "type": "toggle",
+    "img": "images/items/gold_suck_cannon.png",
+    "codes": "gold_suck_cannon"
+  },
+  {
+    "name": "Gold Morph-o-Ray",
+    "type": "toggle",
+    "img": "images/items/gold_morph_o_ray.png",
+    "codes": "gold_morph_o_ray"
+  },
+  {
+    "name": "Aridia Coordinates",
+    "type": "toggle",
+    "img": "images/items/aridia_coordinates.png",
+    "codes": "aridia_coordinates"
+  },
+  {
+    "name": "Batalia Coordinates",
+    "type": "toggle",
+    "img": "images/items/batalia_coordinates.png",
+    "codes": "batalia_coordinates"
+  },
+  {
+    "name": "Blarg Coordinates",
+    "type": "toggle",
+    "img": "images/items/blarg_coordinates.png",
+    "codes": "blarg_coordinates"
+  },
+  {
+    "name": "Drek's Fleet Coordinates",
+    "type": "toggle",
+    "img": "images/items/drek_s_fleet_coordinates.png",
+    "codes": "drek_s_fleet_coordinates"
+  },
+  {
+    "name": "Gaspar Coordinates",
+    "type": "toggle",
+    "img": "images/items/gaspar_coordinates.png",
+    "codes": "gaspar_coordinates"
+  },
+  {
+    "name": "Gemlik Coordinates",
+    "type": "toggle",
+    "img": "images/items/gemlik_coordinates.png",
+    "codes": "gemlik_coordinates"
+  },
+  {
+    "name": "Kalebo III Coordinates",
+    "type": "toggle",
+    "img": "images/items/kalebo_iii_coordinates.png",
+    "codes": "kalebo_iii_coordinates"
+  },
+  {
+    "name": "Kerwan Coordinates",
+    "type": "toggle",
+    "img": "images/items/kerwan_coordinates.png",
+    "codes": "kerwan_coordinates"
+  },
+  {
+    "name": "Novalis Coordinates",
+    "type": "toggle",
+    "img": "images/items/novalis_coordinates.png",
+    "codes": "novalis_coordinates"
+  },
+  {
+    "name": "Oltanis Coordinates",
+    "type": "toggle",
+    "img": "images/items/oltanis_coordinates.png",
+    "codes": "oltanis_coordinates"
+  },
+  {
+    "name": "Orxon Coordinates",
+    "type": "toggle",
+    "img": "images/items/orxon_coordinates.png",
+    "codes": "orxon_coordinates"
+  },
+  {
+    "name": "Quartu Coordinates",
+    "type": "toggle",
+    "img": "images/items/quartu_coordinates.png",
+    "codes": "quartu_coordinates"
+  },
+  {
+    "name": "Rilgar Coordinates",
+    "type": "toggle",
+    "img": "images/items/rilgar_coordinates.png",
+    "codes": "rilgar_coordinates"
+  },
+  {
+    "name": "Umbris Coordinates",
+    "type": "toggle",
+    "img": "images/items/umbris_coordinates.png",
+    "codes": "umbris_coordinates"
+  },
+  {
+    "name": "Drek defeated",
+    "type": "toggle",
+    "img": "images/items/victory.png",
+    "codes": "victory"
+  }
+]

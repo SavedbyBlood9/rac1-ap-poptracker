@@ -1,0 +1,223 @@
+[
+  {
+    "name": "Logic",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "initial_stage_idx": 1,
+    "codes": "setting_logic",
+    "stages": [
+      {
+        "name": "Logic: Relaxed",
+        "img": "images/settings/logic_0.png",
+        "codes": "logic_relaxed",
+        "inherit_codes": false
+      },
+      {
+        "name": "Logic: Standard",
+        "img": "images/settings/logic_1.png",
+        "codes": "logic_standard",
+        "inherit_codes": false
+      },
+      {
+        "name": "Logic: Expert",
+        "img": "images/settings/logic_2.png",
+        "codes": "logic_expert",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Shuffle gadgets",
+    "type": "toggle",
+    "img": "images/settings/opt_gadgets.png",
+    "codes": "opt_gadgets",
+    "initial_active_state": true
+  },
+  {
+    "name": "Shuffle items",
+    "type": "toggle",
+    "img": "images/settings/opt_items.png",
+    "codes": "opt_items",
+    "initial_active_state": false
+  },
+  {
+    "name": "Shuffle weapons",
+    "type": "toggle",
+    "img": "images/settings/opt_weapons.png",
+    "codes": "opt_weapons",
+    "initial_active_state": true
+  },
+  {
+    "name": "Shuffle vendor",
+    "type": "toggle",
+    "img": "images/settings/opt_vendor.png",
+    "codes": "opt_vendor",
+    "initial_active_state": true
+  },
+  {
+    "name": "Shuffle gold bolts",
+    "type": "toggle",
+    "img": "images/settings/opt_gold_bolts.png",
+    "codes": "opt_gold_bolts",
+    "initial_active_state": true
+  },
+  {
+    "name": "Shuffle infobots",
+    "type": "toggle",
+    "img": "images/settings/opt_infobots.png",
+    "codes": "opt_infobots",
+    "initial_active_state": true
+  },
+  {
+    "name": "Shuffle skill points",
+    "type": "toggle",
+    "img": "images/settings/opt_skill_points.png",
+    "codes": "opt_skill_points",
+    "initial_active_state": false
+  },
+  {
+    "name": "Shuffle gold weapons",
+    "type": "toggle",
+    "img": "images/settings/opt_gold_weapons.png",
+    "codes": "opt_gold_weapons",
+    "initial_active_state": false
+  },
+  {
+    "name": "Start in New Game+",
+    "type": "toggle",
+    "img": "images/settings/opt_ngplus.png",
+    "codes": "opt_ngplus",
+    "initial_active_state": false
+  },
+  {
+    "name": "Random starting planet",
+    "type": "toggle",
+    "img": "images/settings/opt_random_start.png",
+    "codes": "opt_random_start",
+    "initial_active_state": false
+  },
+  {
+    "name": "Starting planet",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "codes": "setting_start",
+    "stages": [
+      {
+        "name": "Starting planet: Veldin",
+        "img": "images/planets/veldin.png",
+        "codes": "start_0",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Novalis",
+        "img": "images/planets/novalis.png",
+        "codes": "start_1",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Aridia",
+        "img": "images/planets/aridia.png",
+        "codes": "start_2",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Kerwan",
+        "img": "images/planets/kerwan.png",
+        "codes": "start_3",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Eudora",
+        "img": "images/planets/eudora.png",
+        "codes": "start_4",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Rilgar",
+        "img": "images/planets/rilgar.png",
+        "codes": "start_5",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Blarg",
+        "img": "images/planets/blarg.png",
+        "codes": "start_6",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Umbris",
+        "img": "images/planets/umbris.png",
+        "codes": "start_7",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Batalia",
+        "img": "images/planets/batalia.png",
+        "codes": "start_8",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Gaspar",
+        "img": "images/planets/gaspar.png",
+        "codes": "start_9",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Orxon",
+        "img": "images/planets/orxon.png",
+        "codes": "start_10",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Pokitaru",
+        "img": "images/planets/pokitaru.png",
+        "codes": "start_11",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Hoven",
+        "img": "images/planets/hoven.png",
+        "codes": "start_12",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Gemlik",
+        "img": "images/planets/gemlik.png",
+        "codes": "start_13",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Oltanis",
+        "img": "images/planets/oltanis.png",
+        "codes": "start_14",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Quartu",
+        "img": "images/planets/quartu.png",
+        "codes": "start_15",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Kalebo III",
+        "img": "images/planets/kalebo_iii.png",
+        "codes": "start_16",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Drek's Fleet",
+        "img": "images/planets/drek_s_fleet.png",
+        "codes": "start_17",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting planet: Veldin (return)",
+        "img": "images/planets/veldin_return.png",
+        "codes": "start_18",
+        "inherit_codes": false
+      }
+    ]
+  }
+]

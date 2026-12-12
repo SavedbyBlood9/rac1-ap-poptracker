@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><defs>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f8fc"/><stop offset=".5" stop-color="#b3bccb"/><stop offset="1" stop-color="#6b7488"/></linearGradient>
+<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e7686"/><stop offset="1" stop-color="#262b37"/></linearGradient>
+<linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a7a"/><stop offset=".5" stop-color="#e03434"/><stop offset="1" stop-color="#8e1414"/></linearGradient>
+<linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9adcff"/><stop offset=".5" stop-color="#2f86e0"/><stop offset="1" stop-color="#1a4590"/></linearGradient>
+<linearGradient id="green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4f77a"/><stop offset=".5" stop-color="#4cb83a"/><stop offset="1" stop-color="#1f6a1d"/></linearGradient>
+<linearGradient id="yellow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff59a"/><stop offset=".5" stop-color="#f6c12c"/><stop offset="1" stop-color="#b8740a"/></linearGradient>
+<linearGradient id="orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd585"/><stop offset=".5" stop-color="#ff8a2a"/><stop offset="1" stop-color="#b8420c"/></linearGradient>
+<linearGradient id="purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ebc4ff"/><stop offset=".5" stop-color="#9b4ce0"/><stop offset="1" stop-color="#4f1a88"/></linearGradient>
+<linearGradient id="cyan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4fcff"/><stop offset=".5" stop-color="#3fd6e8"/><stop offset="1" stop-color="#147a90"/></linearGradient>
+<linearGradient id="glove" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef1f7"/><stop offset=".55" stop-color="#a6afc4"/><stop offset="1" stop-color="#5a6380"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff7b0"/><stop offset=".45" stop-color="#ffcf3a"/><stop offset="1" stop-color="#a86a00"/></linearGradient>
+<linearGradient id="board" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff5d3a"/><stop offset="1" stop-color="#ffb22e"/></linearGradient>
+<radialGradient id="glass" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".35" stop-color="#aee9ff" stop-opacity=".8"/><stop offset="1" stop-color="#2a6fb0" stop-opacity=".85"/></radialGradient>
+<radialGradient id="flame" cx=".5" cy=".25" r=".8"><stop offset="0" stop-color="#fffbd0"/><stop offset=".35" stop-color="#ffc23a"/><stop offset=".8" stop-color="#ff5a1a"/><stop offset="1" stop-color="#d0200a"/></radialGradient>
+<radialGradient id="bomb" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#8f97a8"/><stop offset=".5" stop-color="#3b4150"/><stop offset="1" stop-color="#14161e"/></radialGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset=".4" stop-color="#7fe9ff" stop-opacity=".6"/><stop offset="1" stop-color="#7fe9ff" stop-opacity="0"/></radialGradient>
+<filter id="goldify" color-interpolation-filters="sRGB">
+  <feColorMatrix type="saturate" values="0"/>
+  <feComponentTransfer>
+    <feFuncR type="table" tableValues="0.10 0.62 0.98 1 1"/>
+    <feFuncG type="table" tableValues="0.06 0.38 0.74 0.92 1"/>
+    <feFuncB type="table" tableValues="0.04 0.06 0.12 0.45 0.85"/>
+  </feComponentTransfer>
+</filter>
+</defs><clipPath id="clipgemlik"><circle cx="64" cy="64" r="48"/></clipPath>
+<radialGradient id="pggemlik" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#d8d8e0"/><stop offset="1" stop-color="#5a5a68"/></radialGradient>
+<radialGradient id="shgemlik" cx=".3" cy=".25" r=".95"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+<circle cx="64" cy="64" r="53" fill="#d8d8e0" opacity=".25"/>
+<circle cx="64" cy="64" r="48" fill="url(#pggemlik)"/>
+<g clip-path="url(#clipgemlik)"><circle cx="93" cy="28" r="8" fill="#8a8a98" opacity=".6"/><circle cx="91" cy="26" r="5" fill="#fff" opacity=".12"/><circle cx="73" cy="41" r="6" fill="#8a8a98" opacity=".6"/><circle cx="71" cy="39" r="4" fill="#fff" opacity=".12"/><circle cx="30" cy="52" r="4" fill="#8a8a98" opacity=".6"/><circle cx="28" cy="51" r="3" fill="#fff" opacity=".12"/><circle cx="52" cy="78" r="6" fill="#8a8a98" opacity=".6"/><circle cx="50" cy="76" r="5" fill="#fff" opacity=".12"/><circle cx="92" cy="43" r="5" fill="#8a8a98" opacity=".6"/><circle cx="91" cy="41" r="3" fill="#fff" opacity=".12"/><circle cx="28" cy="61" r="6" fill="#8a8a98" opacity=".6"/><circle cx="27" cy="60" r="4" fill="#fff" opacity=".12"/><circle cx="74" cy="55" r="6" fill="#8a8a98" opacity=".6"/><circle cx="72" cy="53" r="4" fill="#fff" opacity=".12"/><circle cx="39" cy="92" r="7" fill="#8a8a98" opacity=".6"/><circle cx="37" cy="90" r="5" fill="#fff" opacity=".12"/><circle cx="64" cy="64" r="48" fill="url(#shgemlik)"/></g>
+<circle cx="64" cy="64" r="48" fill="none" stroke="#15122b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M34 50 A34 34 0 0 1 59 30" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".55"/></svg>

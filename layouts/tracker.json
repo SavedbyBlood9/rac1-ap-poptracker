@@ -1,0 +1,280 @@
+{
+  "rac1_items": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "group",
+        "header": "Gadgets",
+        "content": {
+          "type": "itemgrid",
+          "item_margin": "2,2",
+          "item_size": 40,
+          "h_alignment": "center",
+          "rows": [
+            [
+              "heli_pack",
+              "thruster_pack",
+              "hydro_pack",
+              "sonic_summoner",
+              "o2_mask",
+              "pilot_s_helmet",
+              "swingshot",
+              "hydrodisplacer",
+              "trespasser"
+            ],
+            [
+              "metal_detector",
+              "magneboots",
+              "grindboots",
+              "hologuise",
+              "pda"
+            ]
+          ]
+        }
+      },
+      {
+        "type": "group",
+        "header": "Items",
+        "content": {
+          "type": "itemgrid",
+          "item_margin": "2,2",
+          "item_size": 40,
+          "h_alignment": "center",
+          "rows": [
+            [
+              "hoverboard",
+              "map_o_matic",
+              "bolt_grabber",
+              "persuader",
+              "platinum_zoomerator",
+              "raritanium",
+              "codebot",
+              "premium_nanotech",
+              "ultra_nanotech"
+            ]
+          ]
+        }
+      },
+      {
+        "type": "group",
+        "header": "Weapons",
+        "content": {
+          "type": "itemgrid",
+          "item_margin": "2,2",
+          "item_size": 40,
+          "h_alignment": "center",
+          "rows": [
+            [
+              "suck_cannon",
+              "bomb_glove",
+              "devastator",
+              "visibomb_gun",
+              "taunter",
+              "blaster",
+              "pyrocitor",
+              "mine_glove",
+              "walloper"
+            ],
+            [
+              "tesla_claw",
+              "glove_of_doom",
+              "morph_o_ray",
+              "r_y_n_o",
+              "drone_device",
+              "decoy_glove"
+            ]
+          ]
+        }
+      },
+      {
+        "type": "group",
+        "header": "Gold Weapons",
+        "content": {
+          "type": "itemgrid",
+          "item_margin": "2,2",
+          "item_size": 40,
+          "h_alignment": "center",
+          "rows": [
+            [
+              "gold_bomb_glove",
+              "gold_pyrocitor",
+              "gold_blaster",
+              "gold_glove_of_doom",
+              "gold_mine_glove",
+              "gold_devastator",
+              "gold_decoy_glove",
+              "gold_tesla_claw",
+              "gold_suck_cannon"
+            ],
+            [
+              "gold_morph_o_ray"
+            ]
+          ]
+        }
+      },
+      {
+        "type": "group",
+        "header": "Coordinates",
+        "content": {
+          "type": "itemgrid",
+          "item_margin": "2,2",
+          "item_size": 40,
+          "h_alignment": "center",
+          "rows": [
+            [
+              "novalis_coordinates",
+              "aridia_coordinates",
+              "kerwan_coordinates",
+              "eudora_coordinates",
+              "rilgar_coordinates",
+              "blarg_coordinates",
+              "umbris_coordinates",
+              "batalia_coordinates",
+              "gaspar_coordinates"
+            ],
+            [
+              "orxon_coordinates",
+              "pokitaru_coordinates",
+              "hoven_coordinates",
+              "gemlik_coordinates",
+              "oltanis_coordinates",
+              "quartu_coordinates",
+              "kalebo_iii_coordinates",
+              "drek_s_fleet_coordinates",
+              "veldin_return_coordinates"
+            ]
+          ]
+        }
+      },
+      {
+        "type": "group",
+        "header": "Gold Bolts & Goal",
+        "content": {
+          "type": "itemgrid",
+          "item_margin": "2,2",
+          "item_size": 40,
+          "h_alignment": "center",
+          "rows": [
+            [
+              "gold_bolt",
+              "victory"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "rac1_settings": {
+    "type": "group",
+    "header": "Settings (from the server on connect)",
+    "content": {
+      "type": "itemgrid",
+      "item_margin": "2,2",
+      "item_size": 40,
+      "h_alignment": "center",
+      "rows": [
+        [
+          "setting_logic",
+          "setting_start",
+          "opt_ngplus",
+          "opt_random_start"
+        ],
+        [
+          "opt_gadgets",
+          "opt_items",
+          "opt_weapons",
+          "opt_vendor"
+        ],
+        [
+          "opt_gold_bolts",
+          "opt_infobots",
+          "opt_skill_points",
+          "opt_gold_weapons"
+        ]
+      ]
+    }
+  },
+  "rac1_side": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "layout",
+        "key": "rac1_items"
+      },
+      {
+        "type": "layout",
+        "key": "rac1_settings"
+      }
+    ]
+  },
+  "tracker_horizontal": {
+    "type": "container",
+    "background": "#00000000",
+    "content": {
+      "type": "dock",
+      "dropshadow": true,
+      "content": [
+        {
+          "type": "dock",
+          "dock": "left",
+          "content": [
+            {
+              "type": "layout",
+              "key": "rac1_side"
+            }
+          ]
+        },
+        {
+          "type": "map",
+          "maps": [
+            "galaxy"
+          ]
+        }
+      ]
+    }
+  },
+  "tracker_vertical": {
+    "type": "container",
+    "background": "#00000000",
+    "content": {
+      "type": "dock",
+      "dropshadow": true,
+      "content": [
+        {
+          "type": "dock",
+          "dock": "top",
+          "content": [
+            {
+              "type": "layout",
+              "key": "rac1_side"
+            }
+          ]
+        },
+        {
+          "type": "map",
+          "maps": [
+            "galaxy"
+          ]
+        }
+      ]
+    }
+  },
+  "tracker_default": {
+    "type": "layout",
+    "key": "tracker_horizontal"
+  },
+  "tracker_broadcast": {
+    "type": "array",
+    "orientation": "vertical",
+    "content": [
+      {
+        "type": "layout",
+        "key": "rac1_items"
+      }
+    ]
+  }
+}
