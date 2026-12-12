@@ -25,9 +25,9 @@ TILES = {
     (153, 153): "gold_morph_o_ray",
     # gadgets (green, yellow, orange, red)
     (205, 42): "trespasser", (205, 79): "hydrodisplacer", (205, 116): "swingshot",
-    (242, 42): "metal_detector", (242, 79): "hologuise", (242, 116): "pda",
+    (242, 42): "pda", (242, 79): "metal_detector", (242, 116): "hologuise",
     (279, 42): "heli_pack", (279, 79): "thruster_pack", (279, 116): "hydro_pack",
-    (316, 42): "pilot_s_helmet", (316, 79): "sonic_summoner", (316, 116): "o2_mask",
+    (316, 42): "o2_mask", (316, 79): "sonic_summoner", (316, 116): "pilot_s_helmet",
     (353, 61): "grindboots", (353, 98): "magneboots",
     # items (purple)
     (405, 42): "hoverboard", (405, 79): "persuader", (405, 116): "bolt_grabber",
