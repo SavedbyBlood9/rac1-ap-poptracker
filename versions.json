@@ -1,0 +1,15 @@
+{
+  "versions": [
+    {
+      "package_version": "0.2.0",
+      "download_url": "https://github.com/SavedbyBlood9/rac1-ap-poptracker/releases/download/v0.2.0/rac1-openrac-archipelago-poptracker.zip",
+      "sha256": "4b8cb2a149b9dbd814d5b1bca4c6ffe79945c1b4dad089bc175c7752685ad65e",
+      "changelog": [
+        "Gold bolts now use their own requirements from apworld 2.6.0 instead of needing every gadget, so they turn green once you can actually reach them.",
+        "Drek's Fleet no longer needs the Hologuise to open. Only the checks there that need it ask for it.",
+        "Items that aren't progression in 2.6.0 (the Bomb Glove, the Taunter) are left out of the logic, as in the apworld.",
+        "Location and item IDs are unchanged from 2.5.15, so autotracking works the same."
+      ]
+    }
+  ]
+}

@@ -3,6 +3,7 @@
   "game_name": "Ratchet & Clank",
   "package_uid": "rac1_openrac_archipelago",
   "package_version": "0.2.1",
+  "versions_url": "https://raw.githubusercontent.com/SavedbyBlood9/rac1-ap-poptracker/main/versions.json",
   "author": "Community",
   "min_poptracker_version": "0.25.6",
   "variants": {

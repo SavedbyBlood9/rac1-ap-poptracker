@@ -41,6 +41,30 @@ Archipelago world from [OpenRAC/openrac-mods](https://github.com/OpenRAC/openrac
 
 Requires PopTracker 0.25.6 or newer.
 
+### Updates
+
+From version 0.2.1 on, PopTracker checks for a newer version of the pack each time it loads it.
+If one has been released on GitHub, it asks whether to download it, checks the download
+against its SHA-256 and installs it (the old copy is moved to an `old` folder). Choosing "No"
+asks again on the next start; "Skip version" stops asking for that version.
+
+The check reads [`versions.json`](versions.json) from this repository (`versions_url` in
+`manifest.json`). Version 0.2.0 and older don't have this, so update to 0.2.1 by hand once.
+
+## Making a release
+
+1. Set `package_version` in `manifest.json`, then rebuild the zip from the pack root:
+   `zip -qrX dist/rac1-openrac-archipelago-poptracker.zip manifest.json items layouts locations maps scripts images README.md LICENSE`
+2. Commit and push.
+3. On GitHub, draft a release with the tag `v<package_version>` and attach
+   `rac1-openrac-archipelago-poptracker.zip` (keep that name). A `## Changes` list in the
+   release notes becomes the changelog.
+4. Publish it. The **Update versions.json** workflow (`.github/workflows/versions.yml`) then
+   downloads the attached zip, checks that its version matches the tag, and adds it to
+   `versions.json` with its SHA-256. From then on PopTracker offers it to players. If the
+   workflow fails (for example the tag and `package_version` differ), fix the release and run
+   the workflow again from the Actions tab with the tag.
+
 ## Updating for a new apworld version
 
 The items, locations, map, icons and `scripts/data.lua` are generated from the apworld's
