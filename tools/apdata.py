@@ -5,7 +5,8 @@ from collections import namedtuple
 
 ItemData = namedtuple("ItemData", "id name group progression")
 LocationData = namedtuple("LocationData",
-    "name id kind planet pool vanilla hard soft any planets costly pricey goal")
+    "name id kind planet pool vanilla hard soft any planets costly pricey goal no_progression",
+    defaults=(False,))
 
 def _call(node):
     args = [ast.literal_eval(a) for a in node.args]

@@ -29,6 +29,7 @@ class Ref:
             self.items.add(data["gold_weapons"].get(name, name))
         events = {apdata.event_item(r) for r in data["events"]}
         self.item_names = {i.name for i in data["items"]}
+        self.nonprog = {i.name for i in data["items"] if not i.progression}
         self.events = events
         # Events: Veldin's way to Novalis is always reachable; Victory needs the goal's rule.
         if opts["random_starting_planet"]:
@@ -46,22 +47,21 @@ class Ref:
     def region_ok(self, planet):
         i = self.planets.index(planet)
         ok = i == 0 or planet == self.start or any(n in self.items for n in self.coordinates(planet))
-        if planet == "Drek's Fleet":
-            ok = ok and "Hologuise" in self.items
         return ok
 
     def loc_ok(self, row):
         expert = self.o["logic"] == 2
         if not self.region_ok(row.planet):
             return False
-        if not all(n in self.items for n in row.hard):
+        prog = lambda names: [n for n in names if n not in self.nonprog]  # rules.py is_progression
+        if not all(n in self.items for n in prog(row.hard)):
             return False
-        if row.any and not any(n in self.items for n in row.any):
+        if row.any and not any(n in self.items for n in prog(row.any)):
             return False
         for p in row.planets:
             if not any(n in self.items for n in self.coordinates(p)):
                 return False
-        extra = [n for n in row.soft if n not in row.hard]
+        extra = [n for n in prog(row.soft) if n not in row.hard]
         if extra and not (all(n in self.items for n in extra) or expert):
             return False
         relaxed = self.o["logic"] == 0
@@ -125,6 +125,41 @@ def make_lua():
         for s in loc["sections"]:
             mk(f"@{loc['name']}/{s['name']}", "section", None)
     return lua
+
+
+def apworld_cases(lua, data):
+    """Cases from the apworld's own test/test_logic.py, run against the pack's Lua."""
+    G, obj = lua.globals(), lua.globals().OBJECTS
+    ids = {r.name: str(r.id) for r in data["locations"]}
+
+    def level(location, inv):
+        for i in data["items"]:
+            o = obj[G.ITEM_MAPPING[i.id]]
+            if o.Type == "consumable":
+                o.AcquiredCount = inv.count(i.name)
+            else:
+                o.Active = i.name in inv
+        obj.victory.Active = False
+        obj.setting_logic.CurrentStage = 1
+        obj.setting_start.CurrentStage = 0
+        obj.opt_ngplus.Active = False
+        obj.opt_random_start.Active = False
+        return G.rac1_loc(ids[location])
+
+    fails = []
+    for location, coords, key in (("Kalebo III: gold bolt 1", "Kalebo III Coordinates", "Grindboots"),
+                                  ("Aridia: gold bolt 1", "Aridia Coordinates", "Visibomb Gun")):
+        if level(location, [coords]) == NORMAL:
+            fails.append(f"{location} reachable without {key}")
+        if level(location, [coords, key]) != NORMAL:
+            fails.append(f"{location} not reachable with {key}")
+    codebot = G.LOCATIONS[ids["Drek's Fleet: the CodeBot"]]
+    if "Hologuise" in list(codebot.hard.values()):
+        fails.append("Drek's Fleet: the CodeBot asks for the Hologuise")
+    for f in fails:
+        print("APWORLD CASE FAILED:", f)
+    print(f"apworld cases: {'ok' if not fails else len(fails)}")
+    return not fails
 
 
 def main():
@@ -196,6 +231,7 @@ def main():
                 mismatches += 1
                 print("PLANET MISMATCH", p, opts)
     print(f"logic: {trials} random states, {checked} location checks, {mismatches} mismatches")
+    apworld_cases(lua, data)
 
     # ---------- autotracking ----------
     H = G.HANDLERS

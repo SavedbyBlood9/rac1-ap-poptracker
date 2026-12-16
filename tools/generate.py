@@ -338,6 +338,12 @@ def main():
     out.append("")
     out.append("-- key -> {path, planet index, kind, hard, soft, any, planets}")
     out.append("LOCATIONS = {")
+    # rules.py leaves items that are not progression (the Bomb Glove, the Taunter) out of a rule
+    nonprog = {i.name for i in items if not i.progression}
+    def prog(names):
+        return tuple(n for n in names if n not in nonprog)
+    lua_rows = [(k, p, i, r._replace(hard=prog(r.hard), soft=prog(r.soft), any=prog(r.any)))
+                for k, p, i, r in lua_rows]
     for key, path, pidx, row in lua_rows:
         out.append(f"  [{lua_str(key)}] = {{ path = {lua_str(path)}, planet = {pidx}, kind = {lua_str(row.kind)}, "
                    f"name = {lua_str(row.name)}, hard = {lua_list(row.hard)}, soft = {lua_list(row.soft)}, "

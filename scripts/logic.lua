@@ -1,6 +1,6 @@
 -- Access logic, mirroring the apworld's rules.py:
 --  * a planet opens with its coordinates (Veldin and the starting planet are always open);
---    Drek's Fleet also needs the Hologuise;
+--  * items that are not progression (the Bomb Glove, the Taunter) are left out of every rule;
 --  * a location needs all of its "hard" items, one of its "any" items, and the coordinates of
 --    any other planet it takes;
 --  * its "soft" items (what the game's route uses) are needed in relaxed/standard logic but not
@@ -66,9 +66,6 @@ end
 local function planet_open(index)
     local name = PLANETS[index]
     local open = index == 1 or index == rac1_starting_planet() or has_coordinates(name)
-    if name == "Drek's Fleet" then
-        open = open and rac1_has("Hologuise")
-    end
     return open
 end
 

@@ -2,7 +2,7 @@
 
 A [PopTracker](https://github.com/black-sliver/PopTracker) pack for the Ratchet & Clank 1
 Archipelago world from [OpenRAC/openrac-mods](https://github.com/OpenRAC/openrac-mods)
-(`archipelago/apworld/rac1`, game name `Ratchet & Clank`). Built against apworld **2.5.15**.
+(`archipelago/apworld/rac1`, game name `Ratchet & Clank`). Built against apworld **2.6.0** (use pack 0.1.x for apworld 2.5.x).
 
 ![screenshot](docs/screenshot.png)
 
@@ -12,10 +12,10 @@ Archipelago world from [OpenRAC/openrac-mods](https://github.com/OpenRAC/openrac
   vendor slots, gold bolts, infobots, NPC coordinate rewards, skill points and gold weapon cases.
   Drek's fight is shown too, as a goal section on Veldin (return).
 - **Logic that matches the apworld's `rules.py`:**
-  - A planet opens with its coordinates. Veldin and the starting planet are always open, and
-    Drek's Fleet also needs the Hologuise.
+  - A planet opens with its coordinates. Veldin and the starting planet are always open.
   - A location needs its required gadgets, one of its "any of these" items, and the coordinates
-    of any other planet it involves.
+    of any other planet it involves. Each gold bolt has its own requirements. As in the apworld,
+    items that aren't progression (the Bomb Glove, the Taunter) are left out of the logic.
   - **Yellow (sequence break)** means the location is in logic only on Expert: you're missing a
     gadget the game's normal route uses there. On Expert logic, those locations show green.
   - Gold weapon cases need 40 gold bolts and Drek beaten (unless New Game+ is on).

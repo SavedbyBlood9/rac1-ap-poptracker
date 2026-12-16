@@ -2,7 +2,7 @@
   "name": "Ratchet & Clank (OpenRAC) Archipelago",
   "game_name": "Ratchet & Clank",
   "package_uid": "rac1_openrac_archipelago",
-  "package_version": "0.1.1",
+  "package_version": "0.2.0",
   "author": "Community",
   "min_poptracker_version": "0.25.6",
   "variants": {
