@@ -1,6 +1,11 @@
 {
   "versions": [
     {
+      "package_version": "0.2.1",
+      "download_url": "https://github.com/SavedbyBlood9/rac1-ap-poptracker/releases/download/v0.2.1/rac1-openrac-archipelago-poptracker.zip",
+      "sha256": "71739f0c421222279af198fb5c0fd80ffbe735fa882cd4b3f89d609f955a951b"
+    },
+    {
       "package_version": "0.2.0",
       "download_url": "https://github.com/SavedbyBlood9/rac1-ap-poptracker/releases/download/v0.2.0/rac1-openrac-archipelago-poptracker.zip",
       "sha256": "4b8cb2a149b9dbd814d5b1bca4c6ffe79945c1b4dad089bc175c7752685ad65e",
