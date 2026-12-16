@@ -81,6 +81,33 @@ function onClear(slot_data)
         end
     end
     bulk(false)
+
+    -- Beating Drek is the goal, not an item or a location: the game reports it to the server as
+    -- its client status, which the server keeps in a read-only data storage key.
+    STATUS_KEY = "_read_client_status_" .. tostring(Archipelago.TeamNumber) .. "_" .. tostring(Archipelago.PlayerNumber)
+    Archipelago:SetNotify({STATUS_KEY})
+    Archipelago:Get({STATUS_KEY})
+end
+
+local CLIENT_GOAL = 30
+
+local function onClientStatus(key, value)
+    if key ~= STATUS_KEY or tonumber(value) ~= CLIENT_GOAL then
+        return
+    end
+    set_toggle("victory", true)
+    local goal = Tracker:FindObjectForCode(LOCATIONS["goal"].path)
+    if goal then
+        goal.AvailableChestCount = 0
+    end
+end
+
+function onRetrieved(key, value)
+    onClientStatus(key, value)
+end
+
+function onSetReply(key, value, old)
+    onClientStatus(key, value)
 end
 
 function onItem(index, item_id, item_name, player_number)
@@ -117,3 +144,5 @@ end
 Archipelago:AddClearHandler("rac1 clear", onClear)
 Archipelago:AddItemHandler("rac1 item", onItem)
 Archipelago:AddLocationHandler("rac1 location", onLocation)
+Archipelago:AddRetrievedHandler("rac1 goal", onRetrieved)
+Archipelago:AddSetReplyHandler("rac1 goal", onSetReply)

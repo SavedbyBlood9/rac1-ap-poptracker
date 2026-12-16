@@ -104,6 +104,12 @@ Archipelago = {}
 function Archipelago:AddClearHandler(n, f) HANDLERS.clear = f end
 function Archipelago:AddItemHandler(n, f) HANDLERS.item = f end
 function Archipelago:AddLocationHandler(n, f) HANDLERS.location = f end
+function Archipelago:AddRetrievedHandler(n, f) HANDLERS.retrieved = f end
+function Archipelago:AddSetReplyHandler(n, f) HANDLERS.setreply = f end
+NOTIFY, GETS = {}, {}
+function Archipelago:SetNotify(keys) for _, k in ipairs(keys) do NOTIFY[k] = true end end
+function Archipelago:Get(keys) for _, k in ipairs(keys) do GETS[k] = true end end
+Archipelago.TeamNumber, Archipelago.PlayerNumber = 0, 3
 """
 
 
@@ -258,6 +264,20 @@ def main():
     assert obj[path].AvailableChestCount == 0
     H.clear(lua.table())
     assert obj[path].AvailableChestCount == 1 and not obj.heli_pack.Active
+    # Beating Drek: the goal arrives as the slot's client status (30 = goal), not as an item.
+    key = "_read_client_status_0_3"
+    goal = G.LOCATIONS["goal"].path
+    assert G.NOTIFY[key] and G.GETS[key], "client status key not watched"
+    H.retrieved(key, 20)                       # playing: nothing changes
+    assert not obj.victory.Active and obj[goal].AvailableChestCount == 1
+    H.retrieved("_read_client_status_0_4", 30)  # another slot's goal: ignored
+    assert not obj.victory.Active
+    H.setreply(key, 30, 20)                     # goal reached while connected
+    assert obj.victory.Active and obj[goal].AvailableChestCount == 0
+    H.clear(lua.table())
+    assert not obj.victory.Active and obj[goal].AvailableChestCount == 1
+    H.retrieved(key, 30)                        # goal already reached when connecting
+    assert obj.victory.Active and obj[goal].AvailableChestCount == 0
     print("autotracking: ok")
     return 1 if mismatches else 0
 

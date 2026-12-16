@@ -1,8 +1,11 @@
 """Minimal fake Archipelago server for testing the pack's autotracking in PopTracker.
 usage: python3 -I tools/fake_ap_server.py tools <apworld/rac1 dir> [log file]
-then: poptracker --ap-host ws://127.0.0.1:38281 --ap-slot Tester <pack dir>"""
+then: poptracker --ap-host ws://127.0.0.1:38281 --ap-slot Tester <pack dir>
+FAKE_GOAL=now: the slot has already reached its goal (client status 30) when the tracker connects;
+FAKE_GOAL=later: it reaches it a few seconds after connecting (sent as a SetReply)."""
 import asyncio
 import json
+import os
 import sys
 
 sys.path.insert(0, sys.argv[1])
@@ -23,6 +26,8 @@ SLOT_DATA = {"npc_infobot_checks": 1, "starting_planet": 0, "logic": 2, "shuffle
              "shuffle_infobots": 1, "shuffle_skill_points": 1, "starting_weapons": 0,
              "shuffle_gold_weapons": 1, "shuffle_items": 0, "start_in_new_game_plus": 0,
              "random_starting_planet": 0}
+GOAL = os.environ.get("FAKE_GOAL", "")
+STATUS_KEY = "_read_client_status_0_1"
 log = open(sys.argv[3], "w") if len(sys.argv) > 3 else sys.stdout
 
 
@@ -54,7 +59,15 @@ async def handler(ws):
             elif cmd == "Sync":
                 pass
             elif cmd == "Get":
-                await ws.send(json.dumps([{"cmd": "Retrieved", "keys": {k: None for k in msg.get("keys", [])}}]))
+                status = 30 if GOAL == "now" else 20
+                await ws.send(json.dumps([{"cmd": "Retrieved", "keys": {
+                    k: (status if k == STATUS_KEY else None) for k in msg.get("keys", [])}}]))
+            elif cmd == "SetNotify" and GOAL == "later" and STATUS_KEY in msg.get("keys", []):
+                async def reach_goal():
+                    await asyncio.sleep(4)
+                    await ws.send(json.dumps([{"cmd": "SetReply", "key": STATUS_KEY, "value": 30,
+                                               "original_value": 20, "slot": 1}]))
+                asyncio.ensure_future(reach_goal())
 
 
 async def main():

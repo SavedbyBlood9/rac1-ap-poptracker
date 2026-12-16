@@ -22,6 +22,8 @@ Archipelago world from [OpenRAC/openrac-mods](https://github.com/OpenRAC/openrac
   - A gold weapon counts as its base weapon.
 - **Archipelago autotracking:**
   - Received items and checked locations update the tracker.
+  - Beating Drek marks "Drek defeated" and the goal: the tracker reads the slot's goal status from
+    the server, so this also works when you connect after the game ended.
   - The slot's settings come from slot data: logic level, every shuffle option, New Game+,
     random start and the starting planet.
   - Skill point and gold-case locations are hidden unless their option is on.
